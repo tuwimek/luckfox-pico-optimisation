@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" role="img" aria-labelledby="title desc">
+<title id="title">How the Pico's 64 MiB was divided</title>
+<desc id="desc">The Linux total grew by 16 MiB after the reservation fell from 24 to 8 MiB. About 7 MiB remained outside these rounded categories.</desc>
+<rect width="900" height="216" rx="14" fill="#eef4f7"/>
+<g font-family="Arial, sans-serif" fill="#143348" font-size="18">
+<text x="24" y="33" font-weight="bold">64 MiB physical RAM</text>
+<text x="24" y="84">Factory</text><text x="24" y="141">Headless</text>
+<path fill="#185f83" d="M140 54h363v44H140z M140 111h539v44H140z"/>
+<path fill="#984221" d="M503 54h264v44H503z M679 111h88v44H679z"/>
+<path fill="#c8d8df" d="M767 54h77v44H767z M767 111h77v44H767z"/>
+<g fill="white" font-weight="bold" text-anchor="middle">
+<text x="321" y="82">33 MiB Linux</text><text x="635" y="82">24 MiB CMA</text>
+<text x="409" y="139">49 MiB Linux</text><text x="723" y="139" font-size="13">8 MiB CMA</text></g>
+<text x="785" y="82">~7</text><text x="785" y="139">~7</text>
+<text x="24" y="190" font-size="16">Figures in MiB, rounded. Grey shows the remainder, including kernel memory.</text></g></svg>
